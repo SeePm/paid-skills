@@ -2,7 +2,7 @@
 name: media-audit
 description: Quick audit of an ad account against what the business actually needs. First checks whether each campaign optimizes for the right outcome at the right funnel stage, then takes a fast look through six lenses (setup, measurement, structure and spend, creative, audience, budget and pacing) and ranks what it finds by money at stake. Read-only. Use when asked to audit, review or "take a look at" an account or campaign, find wasted spend or quick wins, on Google Ads, Meta Ads or other ad platforms (auditoría, revisar la cuenta, dónde se pierde plata, oportunidades rápidas). Works from a live connection or exported reports.
 metadata:
-  version: 0.2.0
+  version: 0.2.1
 ---
 
 # Media audit
@@ -12,6 +12,7 @@ The question is not "what is wrong with this account" but "is the money going to
 ## Before any data
 
 - **Have the brief.** Y (the real outcome), what one is worth, and the signal X each platform optimizes for. Without it, run `media-brief` or ask its questions. An audit without Y can only grade the account against itself. Without a cost ceiling for Y, compare with a stated baseline, but leave break-even and profitability unjudged.
+- **Has it spent yet?** A new or empty account has no results to audit: run `media-setup-check` instead.
 - **Ask what worries the user.** Their worry leads; the lenses fill in the rest.
 - **Pick the window.** By default, the last 30 days against the 30 before; choose other comparable periods when the question or sales cycle needs them. Split at changes in budget, bidding, tracking or launches. Use earlier spend and outcome history when judging growth; compare the same season where available.
 
