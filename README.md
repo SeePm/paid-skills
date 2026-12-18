@@ -2,11 +2,7 @@
 
 A small set of skills for the work a media planner does every day. They give your AI the way a senior planner works: start from what the business needs, check the account against it, and say what to do first in a few lines.
 
-They are method, not a full marketing library. The platform details come from your model and from the data you connect.
-
-## Get them
-
-Add Media Planner from the Claude plugin directory, or take one skill at a time from [seepm.app/skills](https://www.seepm.app/skills), which also covers Claude Code, Codex and the Claude app.
+They are method, not a full marketing library. The platform details come from your model and from the data you connect. More about each skill at [seepm.app/skills](https://www.seepm.app/skills).
 
 ## The skills
 
